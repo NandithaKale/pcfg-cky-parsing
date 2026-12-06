@@ -1,0 +1,51 @@
+category,rank,rule_type,lhs,rhs,count,prob,log_prob
+most_probable,1,binary,QP|<$>,CD CD,21,1.0,0.0
+most_probable,2,binary,S|<``-NP+PRP-VP>,. '',16,1.0,0.0
+most_probable,3,lexical,#,#,13,1.0,0.0
+most_probable,4,binary,SBAR|<RB>,IN S,13,1.0,0.0
+most_probable,5,binary,NP+QP|<JJR-IN-$>,CD CD,11,1.0,0.0
+most_probable,6,lexical,WP$,whose,11,1.0,0.0
+most_probable,7,binary,CONJP|<RB>,RB IN,10,1.0,0.0
+most_probable,8,binary,SBAR|<ADVP+RB>,IN S,10,1.0,0.0
+most_probable,9,binary,SINV|<VP+VBZ>,NP SINV|<VP+VBZ-NP>,8,1.0,0.0
+most_probable,10,binary,ADJP|<CD>,CD NN,7,1.0,0.0
+most_probable,11,binary,"S|<NP-,-S+VP-,>",VP .,7,1.0,0.0
+most_probable,12,binary,"S|<NP-,-S+VP>",", S|<NP-,-S+VP-,>",7,1.0,0.0
+most_probable,13,binary,"S|<PP-,-ADVP+RB>",", S|<PP-,-ADVP+RB-,>",7,1.0,0.0
+most_probable,14,binary,"S|<PP-,-NP-ADVP+RB>",VP .,7,1.0,0.0
+most_probable,15,binary,"S|<PP-NP+NN-,-NP>",VP .,7,1.0,0.0
+most_probable,16,binary,FRAG|<FRAG>,: FRAG|<FRAG-:>,6,1.0,0.0
+most_probable,17,binary,"NAC|<NNP-NNP-,>","NNP ,",6,1.0,0.0
+most_probable,18,binary,NP+QP|<CD-CD-NN-TO-CD>,CD NN,6,1.0,0.0
+most_probable,19,binary,NP+QP|<CD-CD-NN-TO>,CD NP+QP|<CD-CD-NN-TO-CD>,6,1.0,0.0
+most_probable,20,binary,NP+QP|<CD-CD-NN>,TO NP+QP|<CD-CD-NN-TO>,6,1.0,0.0
+most_probable,21,binary,NP+QP|<CD-CD>,NN NP+QP|<CD-CD-NN>,6,1.0,0.0
+most_probable,22,binary,SBARQ|<WHADVP+WRB>,SQ .,6,1.0,0.0
+most_probable,23,binary,"SINV|<S-,-VP+VBD>",NP .,6,1.0,0.0
+most_probable,24,binary,S|<ADVP+JJ>,", S|<ADVP+JJ-,>",6,1.0,0.0
+most_probable,25,binary,S|<PP-NP>,VP .,6,1.0,0.0
+most_frequent,1,binary,PP,IN NP,4876,0.653619,-0.42523
+most_frequent,2,lexical,",",",",3947,0.999747,-0.000253
+most_frequent,3,lexical,DT,the,3269,0.508794,-0.675713
+most_frequent,4,binary,NP,DT NP|<DT>,3194,0.164818,-1.802916
+most_frequent,5,lexical,.,.,3062,0.987423,-0.012656
+most_frequent,6,binary,NP,DT NN,2312,0.119304,-2.126077
+most_frequent,7,binary,NP,NP PP,2131,0.109964,-2.207599
+most_frequent,8,binary,NP,NP NP|<NP>,1940,0.100108,-2.301502
+most_frequent,9,lexical,IN,of,1866,0.23798,-1.435569
+most_frequent,10,lexical,TO,to,1733,0.991986,-0.008046
+most_frequent,11,lexical,DT,a,1498,0.233152,-1.456066
+most_frequent,12,binary,S,NP S|<NP>,1347,0.26668,-1.321706
+most_frequent,13,lexical,IN,in,1240,0.158143,-1.844255
+most_frequent,14,lexical,CC,and,1218,0.66521,-0.407652
+most_frequent,15,binary,S|<NP>,VP .,1055,0.783222,-0.244339
+most_frequent,16,lexical,NNP,UNK-CAP,1025,0.156992,-1.851561
+most_frequent,17,binary,NP,NNP NNP,1007,0.051963,-2.957214
+most_frequent,18,binary,S,NP VP,981,0.194219,-1.638769
+most_frequent,19,binary,S+VP,TO VP,773,0.439704,-0.821653
+most_frequent,20,binary,SBAR,IN S,764,0.476012,-0.742311
+most_frequent,21,binary,NP,NNP NP|<NNP>,741,0.038237,-3.263945
+most_frequent,22,binary,VP,VBD VP|<VBD>,722,0.080571,-2.518612
+most_frequent,23,binary,NP|<DT>,JJ NN,704,0.220413,-1.512251
+most_frequent,24,lexical,NN,UNK,698,0.07315,-2.615239
+most_frequent,25,lexical,IN,for,645,0.08226,-2.497871

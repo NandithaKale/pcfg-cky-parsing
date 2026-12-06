@@ -1,0 +1,14 @@
+=== EVALB CROSS-CHECK (Own Implementation vs PYEVALB) ===
+Evaluated sentences (valid parses on dev <=25): 237
+
+Metric                    Own evalb        PYEVALB       Abs Diff
+------------------------------------------------------------------
+Precision (%)             76.569729      76.569729   0.000000e+00
+Recall (%)                74.766054      74.766054   0.000000e+00
+F1 (%)                    75.657143      75.657143   0.000000e+00
+Exact Match (%)           19.409283      19.409283   0.000000e+00
+Average Crossing           1.599156       1.599156   0.000000e+00
+No Crossing (%)           44.303797      44.303797   7.105427e-15
+Tag Accuracy (%)          91.840278      91.840278   1.421085e-14
+------------------------------------------------------------------
+MAX ABSOLUTE DIFFERENCE: 1.421085e-14

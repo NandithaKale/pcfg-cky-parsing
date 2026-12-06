@@ -1,0 +1,123 @@
+=== PP ATTACHMENT ERROR CASES (20 REPRESENTATIVE ERRORS) ===
+
+[1] ERROR (NP->VP) | prep='by' | PP span=(17, 20) 'by Japanese institutions'
+Sentence: Meanwhile , traders in Tokyo say that the prospect of lower U.S. interest rates has spurred dollar buying by Japanese institutions .
+Gold Tree: (S (ADVP (RB Meanwhile)) (, ,) (NP (NP (NNS traders)) (PP (IN in) (NP (NNP Tokyo)))) (VP (VBP say) (SBAR (IN that) (S (NP (NP (DT the) (NN prospect)) (PP (IN of) (NP (JJR lower) (NNP U.S.) (NN interest) (NNS rates)))) (VP (VBZ has) (VP (VBN spurred) (NP (NP (NN dollar) (VBG buying)) (PP (IN by) (NP (JJ Japanese) (NNS institutions))))))))) (. .))
+Pred Tree: (S (ADVP (RB Meanwhile)) (, ,) (NP (NNS traders) (SBAR (IN in) (S (NP (NNP Tokyo)) (VP (VBP say) (PP (IN that) (NP (NP (DT the) (NN prospect)) (PP (IN of) (NP (ADJP (JJR lower) (JJ U.S.)) (NN interest) (NNS rates))))))))) (VP (VBZ has) (VP (VBN spurred) (NP (NN dollar) (NN buying)) (PP (IN by) (NP (JJ Japanese) (NNS institutions))))) (. .))
+
+[2] ERROR (VP->NP) | prep='from' | PP span=(3, 5) 'from California'
+Sentence: Taking a cue from California , more politicians will launch their campaigns by backing initiatives , says David Magleby of Brigham Young University .
+Gold Tree: (SINV (S (S (VP (VBG Taking) (NP (DT a) (NN cue)) (PP (IN from) (NP (NNP California))))) (, ,) (NP (JJR more) (NNS politicians)) (VP (MD will) (VP (VB launch) (NP (PRP$ their) (NNS campaigns)) (PP (IN by) (S (VP (VBG backing) (NP (NNS initiatives)))))))) (, ,) (VP (VBZ says)) (NP (NP (NNP David) (NNP Magleby)) (PP (IN of) (NP (NNP Brigham) (NNP Young) (NNP University)))) (. .))
+Pred Tree: (SINV (S (PP (IN Taking) (NP (NP (DT a) (NN cue)) (PP (IN from) (NP (NNP California))))) (, ,) (NP (JJR more) (NNS politicians)) (VP (MD will) (VP (VB launch) (NP (PRP$ their) (NNS campaigns)) (PP (IN by) (NP (VBG backing) (NNS initiatives)))))) (, ,) (VP (VBZ says)) (NP (NP (NNP David) (NNP Magleby)) (PP (IN of) (NP (NNP Brigham) (NNP Young) (NNP University)))) (. .))
+
+[3] ERROR (NP->VP) | prep='of' | PP span=(14, 17) 'of any kind'
+Sentence: Until Congress acts , the government has n't any authority to issue new debt obligations of any kind , the Treasury said .
+Gold Tree: (S (S (SBAR (IN Until) (S (NP (NNP Congress)) (VP (VBZ acts)))) (, ,) (NP (DT the) (NN government)) (VP (VBZ has) (RB n't) (NP (DT any) (NN authority) (S (VP (TO to) (VP (VB issue) (NP (NP (JJ new) (NN debt) (NNS obligations)) (PP (IN of) (NP (DT any) (NN kind)))))))))) (, ,) (NP (DT the) (NNP Treasury)) (VP (VBD said)) (. .))
+Pred Tree: (S (S (PP (IN Until) (NP (NNP Congress) (NNS acts))) (, ,) (NP (DT the) (NN government)) (VP (VBZ has) (RB n't) (NP (DT any) (NN authority) (S (VP (TO to) (VP (VB issue) (NP (JJ new) (NN debt) (NNS obligations)) (PP (IN of) (NP (DT any) (NN kind))))))))) (, ,) (NP (DT the) (NNP Treasury)) (VP (VBD said)) (. .))
+
+[4] ERROR (VP->NP) | prep='with' | PP span=(17, 22) 'with no sector showing strength'
+Sentence: Spending on private , nonresidential construction was off 2.6 % to an annual rate of $ 99.1 billion with no sector showing strength .
+Gold Tree: (S (NP (NP (NN Spending)) (PP (IN on) (NP (JJ private) (, ,) (JJ nonresidential) (NN construction)))) (VP (VBD was) (ADVP (JJ off) (NP (CD 2.6) (NN %)) (PP (TO to) (NP (NP (DT an) (JJ annual) (NN rate)) (PP (IN of) (NP (QP ($ $) (CD 99.1) (CD billion))))))) (PP (IN with) (S (NP (DT no) (NN sector)) (VP (VBG showing) (NP (NN strength)))))) (. .))
+Pred Tree: (S (NP (NP (NNS Spending)) (PP (IN on) (NP (JJ private) (, ,) (JJ nonresidential) (NN construction)))) (VP (VBD was) (PRT (RP off)) (NP (CD 2.6) (NN %)) (PP (TO to) (NP (NP (DT an) (JJ annual) (NN rate)) (PP (IN of) (NP (NP (QP ($ $) (CD 99.1) (CD billion))) (PP (IN with) (NP (DT no) (NN sector) (NN showing) (NN strength)))))))) (. .))
+
+[5] ERROR (NP->VP) | prep='with' | PP span=(7, 11) 'with any NASD member'
+Sentence: Also , Mr. Otero was barred from association with any NASD member .
+Gold Tree: (S (ADVP (RB Also)) (, ,) (NP (NNP Mr.) (NNP Otero)) (VP (VBD was) (VP (VBN barred) (PP (IN from) (NP (NP (NN association)) (PP (IN with) (NP (DT any) (NNP NASD) (NN member))))))) (. .))
+Pred Tree: (S (ADVP (RB Also)) (, ,) (NP (NNP Mr.) (NNP Otero)) (VP (VBD was) (VP (VBN barred) (NP (IN from) (NN association)) (PP (IN with) (NP (DT any) (NNP NASD) (NN member))))) (. .))
+
+[6] ERROR (VP->NP) | prep='against' | PP span=(17, 21) 'against the rebel forces'
+Sentence: The Contra military command , in a statement from Honduras , said Sandinista troops had launched a major offensive against the rebel forces .
+Gold Tree: (S (NP (DT The) (NNP Contra) (JJ military) (NN command)) (, ,) (PP (IN in) (NP (NP (DT a) (NN statement)) (PP (IN from) (NP (NNP Honduras))))) (, ,) (VP (VBD said) (SBAR (S (NP (NNP Sandinista) (NNS troops)) (VP (VBD had) (VP (VBN launched) (NP (DT a) (JJ major) (NN offensive)) (PP (IN against) (NP (DT the) (NN rebel) (NNS forces)))))))) (. .))
+Pred Tree: (S (NP (NP (DT The) (NNP Contra) (JJ military) (NN command)) (, ,) (PP (IN in) (NP (NP (DT a) (NN statement)) (PP (IN from) (NP (NNP Honduras))))) (, ,)) (VP (VBD said) (SBAR (S (NP (NNP Sandinista) (NNS troops)) (VP (VBD had) (VP (VBN launched) (NP (NP (DT a) (JJ major) (NN offensive)) (PP (IN against) (NP (DT the) (JJ rebel) (NNS forces))))))))) (. .))
+
+[7] ERROR (NP->VP) | prep='for' | PP span=(14, 19) 'for the home and office'
+Sentence: Crude as they were , these early PCs triggered explosive product development in desktop models for the home and office .
+Gold Tree: (S (S (ADJP (ADJP (JJ Crude)) (SBAR (IN as) (S (NP (PRP they)) (VP (VBD were)))))) (, ,) (NP (DT these) (JJ early) (NNS PCs)) (VP (VBD triggered) (NP (NP (JJ explosive) (NN product) (NN development)) (PP (IN in) (NP (NP (NN desktop) (NNS models)) (PP (IN for) (NP (DT the) (NN home) (CC and) (NN office))))))) (. .))
+Pred Tree: (S (S (VP (VBG Crude) (SBAR (IN as) (S (NP (PRP they)) (VP (VBD were)))))) (, ,) (NP (DT these) (JJ early) (NNS PCs)) (VP (VBN triggered) (NP (NP (JJ explosive) (NN product) (NN development)) (PP (IN in) (NP (JJ desktop) (NNS models)))) (PP (IN for) (NP (DT the) (NN home) (CC and) (NN office)))) (. .))
+
+[8] ERROR (VP->NP) | prep='on' | PP span=(12, 15) 'on the block'
+Sentence: In July , closely held Hearst , based in New York , put the paper on the block .
+Gold Tree: (S (PP (IN In) (NP (NNP July))) (, ,) (NP (NP (ADJP (RB closely) (VBN held)) (NNP Hearst)) (, ,) (VP (VBN based) (PP (IN in) (NP (NNP New) (NNP York)))) (, ,)) (VP (VBD put) (NP (DT the) (NN paper)) (PP (IN on) (NP (DT the) (NN block)))) (. .))
+Pred Tree: (S (PP (IN In) (NP (NNP July))) (, ,) (NP (NP (ADJP (RB closely) (VBN held)) (NNP Hearst)) (, ,) (VP (VBN based) (PP (IN in) (NP (NNP New) (NNP York)))) (, ,)) (VP (VBD put) (NP (NP (DT the) (NN paper)) (PP (IN on) (NP (DT the) (NN block))))) (. .))
+
+[9] ERROR (NP->VP) | prep='to' | PP span=(15, 18) 'to 14.26 cents'
+Sentence: The May contract , which also is without restraints , ended with a gain of 0.54 cent to 14.26 cents .
+Gold Tree: (S (NP (NP (DT The) (NNP May) (NN contract)) (, ,) (SBAR (WHNP (WDT which)) (S (ADVP (RB also)) (VP (VBZ is) (PP (IN without) (NP (NNS restraints)))))) (, ,)) (VP (VBD ended) (PP (IN with) (NP (NP (DT a) (NN gain)) (PP (IN of) (NP (CD 0.54) (NN cent))) (PP (TO to) (NP (CD 14.26) (NNS cents)))))) (. .))
+Pred Tree: (S (NP (NP (DT The) (NNP May) (NN contract)) (, ,) (SBAR (WHNP (WDT which)) (S (ADVP (RB also)) (VP (VBZ is) (PP (IN without) (NP (NNS restraints)))))) (, ,)) (VP (VBD ended) (PP (IN with) (NP (NP (DT a) (NN gain)) (PP (IN of) (NP (CD 0.54) (NN cent))))) (PP (TO to) (NP (CD 14.26) (NNS cents)))) (. .))
+
+[10] ERROR (VP->NP) | prep='out' | PP span=(12, 22) 'out of a total research budget of $ 8 billion'
+Sentence: The NIH currently spends about $ 8 million annually on fetal-tissue research out of a total research budget of $ 8 billion .
+Gold Tree: (S (NP (DT The) (NNP NIH)) (ADVP (RB currently)) (VP (VBZ spends) (NP (NP (QP (IN about) ($ $) (CD 8) (CD million)))) (ADVP (RB annually)) (PP (IN on) (NP (JJ fetal-tissue) (NN research))) (PP (IN out) (PP (IN of) (NP (NP (DT a) (JJ total) (NN research) (NN budget)) (PP (IN of) (NP (QP ($ $) (CD 8) (CD billion)))))))) (. .))
+Pred Tree: (S (NP (NP (NP (NP (DT The) (NNP NIH)) (ADVP (RB currently))) (NNS spends)) (PP (IN about) (NP (QP ($ $) (CD 8) (CD million))))) (ADVP (RB annually)) (VP (IN on) (NP (NP (JJ fetal-tissue) (NN research)) (PP (IN out) (PP (IN of) (NP (NP (DT a) (JJ total) (NN research) (NN budget)) (PP (IN of) (NP (QP ($ $) (CD 8) (CD billion))))))))) (. .))
+
+[11] ERROR (NP->VP) | prep='in' | PP span=(15, 19) 'in encouraging new drugs'
+Sentence: Congress could create a compensation program to help such victims while protecting the national interest in encouraging new drugs .
+Gold Tree: (S (NP (NNP Congress)) (VP (MD could) (VP (VB create) (NP (NP (DT a) (NN compensation) (NN program)) (SBAR (S (VP (TO to) (VP (VB help) (NP (JJ such) (NNS victims)) (SBAR (IN while) (S (VP (VBG protecting) (NP (NP (DT the) (JJ national) (NN interest)) (PP (IN in) (S (VP (VBG encouraging) (NP (JJ new) (NNS drugs)))))))))))))))) (. .))
+Pred Tree: (S (NP (NNP Congress)) (VP (MD could) (VP (VB create) (NP (DT a) (NN compensation) (NN program) (S (VP (TO to) (VP (VB help) (NP (JJ such) (NNS victims)) (PP (IN while) (S (VP (VBG protecting) (NP (DT the) (JJ national) (NN interest)) (PP (IN in) (S (VP (VBG encouraging) (NP (JJ new) (NNS drugs)))))))))))))) (. .))
+
+[12] ERROR (VP->NP) | prep='throughout' | PP span=(6, 9) 'throughout the organization'
+Sentence: They expect him to cut costs throughout the organization .
+Gold Tree: (S (NP (PRP They)) (VP (VBP expect) (S (NP (PRP him)) (VP (TO to) (VP (VB cut) (NP (NNS costs)) (PP (IN throughout) (NP (DT the) (NN organization))))))) (. .))
+Pred Tree: (S (NP (PRP They)) (VP (VBP expect) (NP (PRP him)) (S (VP (TO to) (VP (VB cut) (NP (NP (NNS costs)) (PP (IN throughout) (NP (DT the) (NN organization)))))))) (. .))
+
+[13] ERROR (NP->VP) | prep='for' | PP span=(5, 17) 'for many types of watches covered by 58 different U.S. tariff classifications'
+Sentence: Timex had requested duty-free treatment for many types of watches , covered by 58 different U.S. tariff classifications .
+Gold Tree: (S (NP (NNP Timex)) (VP (VBD had) (VP (VBN requested) (NP (NP (JJ duty-free) (NN treatment)) (PP (IN for) (NP (NP (JJ many) (NNS types)) (PP (IN of) (NP (NNS watches))) (, ,) (VP (VBN covered) (PP (IN by) (NP (CD 58) (JJ different) (NNP U.S.) (NN tariff) (NNS classifications))))))))) (. .))
+Pred Tree: (S (NP (NNS Timex)) (VP (VBD had) (VP (VBN requested) (NP (JJ duty-free) (NN treatment)) (PP (IN for) (NP (NP (JJ many) (NNS types)) (PP (IN of) (NP (NNS watches))) (, ,) (VP (VBN covered) (PP (IN by) (NP (CD 58) (JJ different) (JJ U.S.) (NN tariff) (NNS classifications)))))))) (. .))
+
+[14] ERROR (VP->NP) | prep='among' | PP span=(7, 11) 'among several securities firms'
+Sentence: Recently , Drexel circulated a private financial statement among several securities firms showing that its earnings performance has diminished this year from previous years .
+Gold Tree: (S (ADVP (RB Recently)) (, ,) (NP (NNP Drexel)) (VP (VBD circulated) (NP (NP (DT a) (JJ private) (JJ financial) (NN statement))) (PP (IN among) (NP (JJ several) (NNS securities) (NNS firms))) (VP (VBG showing) (SBAR (IN that) (S (NP (PRP$ its) (NNS earnings) (NN performance)) (VP (VBZ has) (VP (VBN diminished) (NP (DT this) (NN year)) (PP (IN from) (NP (JJ previous) (NNS years))))))))) (. .))
+Pred Tree: (S (ADVP (RB Recently)) (, ,) (NP (NNP Drexel)) (VP (VBD circulated) (SBAR (S (NP (NP (DT a) (JJ private) (JJ financial) (NN statement)) (PP (IN among) (NP (JJ several) (NNS securities) (NNS firms))) (VP (VBG showing) (PP (IN that) (NP (PRP$ its) (NNS earnings) (NN performance))))) (VP (VBZ has) (VP (VBN diminished) (NP (NP (DT this) (NN year)) (PP (IN from) (NP (JJ previous) (NNS years))))))))) (. .))
+
+[15] ERROR (NP->VP) | prep='in' | PP span=(9, 12) 'in Japanese behavior'
+Sentence: The fire is also fueled by growing international interest in Japanese behavior .
+Gold Tree: (S (NP (DT The) (NN fire)) (VP (VBZ is) (ADVP (RB also)) (VP (VBN fueled) (PP (IN by) (NP (NP (JJ growing) (JJ international) (NN interest)) (PP (IN in) (NP (JJ Japanese) (NN behavior))))))) (. .))
+Pred Tree: (S (NP (DT The) (NN fire)) (VP (VBZ is) (ADVP (RB also)) (VP (VBN fueled) (PP (IN by) (S (VP (VBG growing) (NP (JJ international) (NN interest)) (PP (IN in) (NP (JJ Japanese) (NN behavior)))))))) (. .))
+
+[16] ERROR (NP->VP) | prep='for' | PP span=(12, 16) 'for top scientific posts'
+Sentence: Some researchers have charged that the administration is imposing new ideological tests for top scientific posts .
+Gold Tree: (S (NP (DT Some) (NNS researchers)) (VP (VBP have) (VP (VBN charged) (SBAR (IN that) (S (NP (DT the) (NN administration)) (VP (VBZ is) (VP (VBG imposing) (NP (NP (JJ new) (JJ ideological) (NNS tests)) (PP (IN for) (NP (JJ top) (JJ scientific) (NNS posts)))))))))) (. .))
+Pred Tree: (S (NP (DT Some) (NNS researchers)) (VP (VBP have) (VP (VBN charged) (SBAR (IN that) (S (NP (DT the) (NN administration)) (VP (VBZ is) (VP (VBG imposing) (NP (JJ new) (NN ideological) (NNS tests)) (PP (IN for) (NP (JJ top) (JJ scientific) (NNS posts))))))))) (. .))
+
+[17] ERROR (VP->NP) | prep='because' | PP span=(5, 18) 'because of the observance of All Saints ' Day across much of Europe'
+Sentence: Trading was muted in part because of the observance of All Saints ' Day across much of Europe .
+Gold Tree: (S (NP (NN Trading)) (VP (VBD was) (VP (VBN muted) (PP (IN in) (NP (NN part))) (PP (IN because) (IN of) (NP (NP (DT the) (NN observance)) (PP (IN of) (NP (NNP All) (NNP Saints) (POS ') (NNP Day))) (PP (IN across) (NP (NP (JJ much)) (PP (IN of) (NP (NNP Europe))))))))) (. .))
+Pred Tree: (S (NP (NN Trading)) (VP (VBD was) (VP (VBN muted) (PP (IN in) (NP (NP (NN part)) (PP (IN because) (PP (IN of) (NP (NP (DT the) (NN observance)) (PP (IN of) (NP (NP (DT All) (NNP Saints) (POS ')) (VP (VBN Day) (PP (IN across) (NP (NP (JJ much)) (PP (IN of) (NP (NNP Europe))))))))))))))) (. .))
+
+[18] ERROR (VP->NP) | prep='by' | PP span=(9, 16) 'by 10 million tons basically in half'
+Sentence: Mr. Bush 's legislative package promises to cut emissions by 10 million tons -- basically in half -- by the year 2000 .
+Gold Tree: (S (NP (NP (NNP Mr.) (NNP Bush) (POS 's)) (JJ legislative) (NN package)) (VP (VBZ promises) (S (VP (TO to) (VP (VB cut) (NP (NNS emissions)) (PP (PP (IN by) (NP (QP (CD 10) (CD million)) (NNS tons))) (PRN (: --) (ADVP (RB basically)) (PP (IN in) (NP (DT half))) (: --))) (PP (IN by) (NP (DT the) (NN year) (CD 2000))))))) (. .))
+Pred Tree: (S (NP (NP (NNP Mr.) (NNP Bush) (POS 's)) (JJ legislative) (NN package)) (VP (VBZ promises) (S (VP (TO to) (VP (VB cut) (NP (NP (NNS emissions)) (PP (IN by) (NP (NP (QP (CD 10) (CD million)) (NNS tons)) (: --) (ADVP (RB basically) (PP (IN in) (NP (NN half))))))) (: --) (PP (IN by) (NP (DT the) (NN year) (NN 2000))))))) (. .))
+
+[19] ERROR (NP->VP) | prep='with' | PP span=(18, 21) 'with no openings'
+Sentence: He and others prefer to install railings such as the `` type F safety shape , '' a four-foot-high concrete slab with no openings .
+Gold Tree: (S (NP (PRP He) (CC and) (NNS others)) (VP (VBP prefer) (S (VP (TO to) (VP (VB install) (NP (NP (NNS railings)) (PP (JJ such) (IN as) (NP (NP (DT the) (`` ``) (NN type) (NN F) (NN safety) (NN shape)) (, ,) ('' '') (NP (NP (DT a) (JJ four-foot-high) (JJ concrete) (NN slab)) (PP (IN with) (NP (DT no) (NNS openings))))))))))) (. .))
+Pred Tree: (S (NP (NP (PRP He)) (CC and) (NP (NP (NNS others)) (VP (VBN prefer) (PP (TO to) (NP (NP (NP (JJ install) (NNS railings)) (PP (JJ such) (IN as) (NP (DT the) (`` ``) (NN type) (NN F) (NN safety) (NN shape)))) (, ,) ('' '') (NP (DT a) (JJ four-foot-high) (NN concrete))))))) (VP (VBP slab) (PP (IN with) (NP (DT no) (NNS openings)))) (. .))
+
+[20] ERROR (VP->NP) | prep='in' | PP span=(14, 17) 'in the region'
+Sentence: The Baker proposal reasserts Washington 's intention to continue playing a leading political role in the region .
+Gold Tree: (S (NP (DT The) (NNP Baker) (NN proposal)) (VP (VBZ reasserts) (NP (NP (NNP Washington) (POS 's)) (NN intention) (S (VP (TO to) (VP (VB continue) (S (VP (VBG playing) (NP (DT a) (VBG leading) (JJ political) (NN role)) (PP (IN in) (NP (DT the) (NN region)))))))))) (. .))
+Pred Tree: (S (NP (DT The) (NNP Baker) (NN proposal)) (VP (VBZ reasserts) (NP (NP (NNP Washington) (POS 's)) (NN intention) (S (VP (TO to) (VP (VB continue) (S (VP (VBG playing) (NP (NP (DT a) (VBG leading) (JJ political) (NN role)) (PP (IN in) (NP (DT the) (NN region))))))))))) (. .))
+
+=== CORRECTLY RESOLVED PP ATTACHMENT CASES ===
+
+[C1] CORRECT (VP->VP) | prep='on' | PP span=(7, 19) 'on an interpretation of the appropriations clause that is erroneous and unconstitutional'
+Sentence: This species of congressional action is predicated on an interpretation of the appropriations clause that is erroneous and unconstitutional .
+Gold Tree: (S (NP (NP (DT This) (NN species)) (PP (IN of) (NP (JJ congressional) (NN action)))) (VP (VBZ is) (VP (VBN predicated) (PP (IN on) (NP (NP (DT an) (NN interpretation)) (PP (IN of) (NP (DT the) (NNS appropriations) (NN clause))) (SBAR (WHNP (WDT that)) (S (VP (VBZ is) (ADJP (JJ erroneous) (CC and) (JJ unconstitutional))))))))) (. .))
+Pred Tree: (S (NP (DT This)) (VP (VBZ species) (SBAR (IN of) (S (NP (JJ congressional) (NN action)) (VP (VBZ is) (VP (VBN predicated) (PP (IN on) (NP (NP (DT an) (NN interpretation)) (PP (IN of) (NP (NP (DT the) (NNS appropriations) (NN clause)) (SBAR (WHNP (WDT that)) (S (VP (VBZ is) (ADJP (JJ erroneous) (CC and) (JJ unconstitutional)))))))))))))) (. .))
+
+[C2] CORRECT (VP->VP) | prep='within' | PP span=(6, 9) 'within a community'
+Sentence: Stadiums tend to redistribute existing wealth within a community , not create more of it .
+Gold Tree: (S (NP (NNS Stadiums)) (VP (VBP tend) (S (VP (TO to) (VP (VP (VB redistribute) (NP (VBG existing) (NN wealth)) (PP (IN within) (NP (DT a) (NN community)))) (, ,) (RB not) (VP (VB create) (NP (NP (JJR more)) (PP (IN of) (NP (PRP it))))))))) (. .))
+Pred Tree: (S (NP (NNS Stadiums)) (VP (VBP tend) (S (VP (TO to) (VP (VB redistribute) (VP (VP (VBG existing) (ADVP (RB wealth)) (PP (IN within) (NP (DT a) (NN community)))) (, ,) (RB not) (VP (VB create) (NP (NP (JJR more)) (PP (IN of) (NP (PRP it)))))))))) (. .))
+
+[C3] CORRECT (VP->VP) | prep='into' | PP span=(6, 10) 'into the telephone business'
+Sentence: Western Union indeed wanted to get into the telephone business .
+Gold Tree: (S (NP (NNP Western) (NNP Union)) (ADVP (RB indeed)) (VP (VBD wanted) (S (VP (TO to) (VP (VB get) (PP (IN into) (NP (DT the) (NN telephone) (NN business))))))) (. .))
+Pred Tree: (S (NP (JJ Western) (NNP Union)) (ADVP (RB indeed)) (VP (VBD wanted) (S (VP (TO to) (VP (VB get) (PP (IN into) (NP (DT the) (NN telephone) (NN business))))))) (. .))
+
+[C4] CORRECT (VP->VP) | prep='in' | PP span=(7, 9) 'in 1984'
+Sentence: A faster version , the SuperDot , was launched in 1984 .
+Gold Tree: (S (NP (NP (DT A) (JJR faster) (NN version)) (, ,) (NP (DT the) (NNP SuperDot)) (, ,)) (VP (VBD was) (VP (VBN launched) (PP (IN in) (NP (CD 1984))))) (. .))
+Pred Tree: (S (NP (NP (DT A) (JJR faster) (NN version)) (, ,) (NP (DT the) (NN SuperDot)) (, ,)) (VP (VBD was) (VP (VBN launched) (PP (IN in) (NP (CD 1984))))) (. .))

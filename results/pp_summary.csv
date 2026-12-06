@@ -1,0 +1,13 @@
+metric,value
+total_gold_pp,363.0
+total_pred_pp,364.0
+matched_pp_spans,271.0
+pp_bracket_precision_pct,74.4505
+pp_bracket_recall_pct,74.6556
+pp_bracket_f1_pct,74.553
+matched_np_vp_pps,223.0
+unmatched_gold_np_vp_pps,78.0
+other_pred_parent_np_vp_pps,6.0
+pcfg_pp_attachment_acc_pct,80.7175
+baseline_always_low_np_acc_pct,47.9821
+baseline_always_high_vp_acc_pct,52.0179

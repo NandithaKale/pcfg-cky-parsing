@@ -1,0 +1,60 @@
+=== CKY WORKED EXAMPLE ===
+Sentence: Beauty Takes Backseat To Safety on Bridges
+
+Tokens (7): [0:Beauty] [1:Takes] [2:Backseat] [3:To] [4:Safety] [5:on] [6:Bridges]
+
+--- Span length 1 ---
+  (0,1) 'Beauty': ADJP+UH (0.000 <- 'Beauty'); INTJ+UH (0.000 <- 'Beauty'); S+NP+NNP (-0.693 <- 'Beauty'); NP+VB (-0.693 <- 'Beauty'); NP+FW (-0.693 <- 'Beauty'); NP+NNPS (-1.386 <- 'Beauty') ... (+36 more)
+  (1,2) 'Takes': ADJP+UH (0.000 <- 'Takes'); INTJ+UH (0.000 <- 'Takes'); S+NP+NNP (-0.693 <- 'Takes'); NP+VB (-0.693 <- 'Takes'); NP+FW (-0.693 <- 'Takes'); NP+NNPS (-1.386 <- 'Takes') ... (+36 more)
+  (2,3) 'Backseat': ADJP+UH (0.000 <- 'Backseat'); INTJ+UH (0.000 <- 'Backseat'); S+NP+NNP (-0.693 <- 'Backseat'); NP+VB (-0.693 <- 'Backseat'); NP+FW (-0.693 <- 'Backseat'); NP+NNPS (-1.386 <- 'Backseat') ... (+36 more)
+  (3,4) 'To': TO (-4.901 <- 'To')
+  (4,5) 'Safety': NNP (-8.091 <- 'Safety'); NN (-9.163 <- 'Safety')
+  (5,6) 'on': RP (-0.916 <- 'on'); PP+IN (-2.485 <- 'on'); IN (-2.968 <- 'on'); PRT+RP (-4.382 <- 'on'); ADVP+RB (-6.983 <- 'on')
+  (6,7) 'Bridges': ADJP+UH (0.000 <- 'Bridges'); INTJ+UH (0.000 <- 'Bridges'); S+NP+NNP (-0.693 <- 'Bridges'); NP+VB (-0.693 <- 'Bridges'); NP+FW (-0.693 <- 'Bridges'); NP+NNPS (-1.386 <- 'Bridges') ... (+36 more)
+
+--- Span length 2 ---
+  (0,2) 'Beauty Takes': NP|<JJ-NN-NNP-NNP> (-3.467 <- NNPS@1 + NNP); NP|<NAC-VBG-NN> (-3.703 <- NNP@1 + NNP); NX+NP|<DT-NNP> (-3.703 <- NNP@1 + NNP); NP|<NP-CD-NNP> (-3.703 <- NNP@1 + NNP); NP|<DT-NNP-NNP-NNPS-CC> (-3.703 <- NNP@1 + NNP); NP|<NAC-CD> (-3.703 <- NNP@1 + NNP) ... (+538 more)
+  (1,3) 'Takes Backseat': NP|<JJ-NN-NNP-NNP> (-3.467 <- NNPS@2 + NNP); NP|<NAC-VBG-NN> (-3.703 <- NNP@2 + NNP); NX+NP|<DT-NNP> (-3.703 <- NNP@2 + NNP); NP|<NP-CD-NNP> (-3.703 <- NNP@2 + NNP); NP|<DT-NNP-NNP-NNPS-CC> (-3.703 <- NNP@2 + NNP); NP|<NAC-CD> (-3.703 <- NNP@2 + NNP) ... (+538 more)
+  (2,4) 'Backseat To': <EMPTY>
+  (3,5) 'To Safety': <EMPTY>
+  (4,6) 'Safety on': <EMPTY>
+  (5,7) 'on Bridges': NP|<DT-CD-NNP-IN-NNP-NNP> (-4.820 <- IN@6 + NNP); NP|<NP-NNP-IN-NNP-NNP> (-4.820 <- IN@6 + NNP); PP|<RB-RB> (-5.757 <- IN@6 + NP+NNP); VP+PP (-6.162 <- IN@6 + NP+NNP); FRAG+PP (-6.162 <- IN@6 + NP+NNP); PP|<NP> (-7.143 <- IN@6 + NP+NNP) ... (+46 more)
+
+--- Span length 3 ---
+  (0,3) 'Beauty Takes Backseat': NX+NP|<DT> (-5.555 <- NNP@1 + NX+NP|<DT-NNP>); FRAG+NP|<DT> (-5.555 <- NNP@1 + FRAG+NP|<DT-NNP>); NP|<NNP-NNP-CD> (-5.555 <- NNP@1 + NP|<NNP-NNP-CD-NNP>); NP|<NNP-NNP-NN-NN> (-5.555 <- NNP@1 + NP|<NNP-NNP-NN-NN-NNP>); NP|<DT-JJ-NNP-NNP-CC> (-6.248 <- NNP@1 + NP|<DT-JJ-NNP-NNP-CC-NNP>); NP|<NNP-NNP-CC> (-6.248 <- NNP@1 + NP|<NNP-NNP-CC-NNP>) ... (+563 more)
+  (1,4) 'Takes Backseat To': <EMPTY>
+  (2,5) 'Backseat To Safety': <EMPTY>
+  (3,6) 'To Safety on': <EMPTY>
+  (4,7) 'Safety on Bridges': NP|<DT-CD-NNP-IN-NNP> (-12.911 <- NNP@5 + NP|<DT-CD-NNP-IN-NNP-NNP>); NP|<NP-NNP-IN-NNP> (-12.911 <- NNP@5 + NP|<NP-NNP-IN-NNP-NNP>); NP|<NP-JJS-NN> (-17.316 <- NN@5 + PP); NAC (-17.509 <- NNP@5 + PP); NP|<NP+JJ> (-19.261 <- NN@5 + PP); QP|<DT> (-19.588 <- NN@5 + QP|<DT-NN>) ... (+21 more)
+
+--- Span length 4 ---
+  (0,4) 'Beauty Takes Backseat To': <EMPTY>
+  (1,5) 'Takes Backseat To Safety': <EMPTY>
+  (2,6) 'Backseat To Safety on': <EMPTY>
+  (3,7) 'To Safety on Bridges': PP|<DT> (-28.782 <- TO@4 + NP); SBAR+S+VP (-30.139 <- TO@4 + VP); PP (-30.349 <- TO@4 + NP); S+VP (-30.752 <- TO@4 + VP); PP|<ADVP+RB> (-30.902 <- TO@4 + NP); S+VP|<ADVP+RB> (-31.722 <- TO@4 + VP) ... (+4 more)
+
+--- Span length 5 ---
+  (0,5) 'Beauty Takes Backseat To Safety': <EMPTY>
+  (1,6) 'Takes Backseat To Safety on': <EMPTY>
+  (2,7) 'Backseat To Safety on Bridges': VP|<NNS> (-33.047 <- NP+NNS@3 + PP); VP|<VBD-ADVP+IN> (-33.137 <- NP+NNP@3 + PP); NAC (-33.466 <- NNP@3 + PP); S+VP|<NN> (-33.740 <- NP+NNS@3 + PP); VP|<VBD-CC-VBD> (-34.085 <- NP+NN@3 + PP); VP|<RB> (-34.108 <- VBG@3 + PP) ... (+215 more)
+
+--- Span length 6 ---
+  (0,6) 'Beauty Takes Backseat To Safety on': <EMPTY>
+  (1,7) 'Takes Backseat To Safety on Bridges': S+VP|<ADVP+RB-VBG> (-37.009 <- NP@3 + PP); VP|<VB-,-PP-,> (-37.009 <- NP@3 + PP); VP|<ADVP+RB-VBG> (-37.009 <- NP@3 + PP); VP|<VBG-``> (-37.009 <- NP@3 + PP); VP+VP|<ADVP+RB-VBD> (-37.009 <- NP@3 + PP); VP|<VBZ-NP+NNP> (-37.009 <- NP@3 + PP) ... (+463 more)
+
+--- Span length 7 ---
+  (0,7) 'Beauty Takes Backseat To Safety on Bridges': S+VP|<ADVP+RB-VBG> (-40.162 <- NP@3 + PP); VP|<VB-,-PP-,> (-40.162 <- NP@3 + PP); VP|<ADVP+RB-VBG> (-40.162 <- NP@3 + PP); VP|<VBG-``> (-40.162 <- NP@3 + PP); VP+VP|<ADVP+RB-VBD> (-40.162 <- NP@3 + PP); VP|<VBZ-NP+NNP> (-40.162 <- NP@3 + PP) ... (+517 more)
+
+Best Root Symbol: NP
+Total Log-Probability: -45.665283
+Total Probability: 1.471701e-20
+
+Reconstructed CNF Tree:
+(NP
+  (NP (NNP Beauty) (NP|<NNP> (NNP Takes) (NNP Backseat)))
+  (PP (TO To) (NP (NNP Safety) (NP|<NNP> (IN on) (NNP Bridges)))))
+
+Un-binarized / Un-collapsed Penn Tree:
+(NP
+  (NP (NNP Beauty) (NNP Takes) (NNP Backseat))
+  (PP (TO To) (NP (NNP Safety) (IN on) (NNP Bridges))))

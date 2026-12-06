@@ -1,0 +1,156 @@
+=== Example 1 (length=13) ===
+BEFORE (Cleaned Penn Tree):
+(S
+  (NP (PRP She))
+  (VP
+    (VP (VBD was) (ADJP (JJ untrained)))
+    (CC and)
+    (, ,)
+    (VP
+      (PP (IN in) (NP (CD one) (JJ botched) (NN job)))
+      (VBD killed)
+      (NP (DT a) (NN client))))
+  (. .))
+
+AFTER (CNF, h=inf, v=1):
+(S
+  (NP+PRP She)
+  (S|<NP+PRP>
+    (VP
+      (VP (VBD was) (ADJP+JJ untrained))
+      (VP|<VP>
+        (CC and)
+        (VP|<VP-CC>
+          (, ,)
+          (VP
+            (PP (IN in) (NP (CD one) (NP|<CD> (JJ botched) (NN job))))
+            (VP|<PP> (VBD killed) (NP (DT a) (NN client)))))))
+    (. .)))
+
+ROUNDTRIP EXACT MATCH: True
+
+=== Example 2 (length=12) ===
+BEFORE (Cleaned Penn Tree):
+(S
+  (NP (JJ Pro-forma) (NN balance) (NNS sheets))
+  (VP
+    (ADVP (RB clearly))
+    (VBP show)
+    (SBAR
+      (WHADVP (WRB why))
+      (S
+        (NP (NNP Cray) (NNP Research))
+        (VP (VBD favored) (NP (DT the) (NN spinoff))))))
+  (. .))
+
+AFTER (CNF, h=inf, v=1):
+(S
+  (NP (JJ Pro-forma) (NP|<JJ> (NN balance) (NNS sheets)))
+  (S|<NP>
+    (VP
+      (ADVP+RB clearly)
+      (VP|<ADVP+RB>
+        (VBP show)
+        (SBAR
+          (WHADVP+WRB why)
+          (S
+            (NP (NNP Cray) (NNP Research))
+            (VP (VBD favored) (NP (DT the) (NN spinoff)))))))
+    (. .)))
+
+ROUNDTRIP EXACT MATCH: True
+
+=== Example 3 (length=14) ===
+BEFORE (Cleaned Penn Tree):
+(S
+  (NP (DT The) (CD two) (NNS partners))
+  (ADVP (RB merely))
+  (VP
+    (VBD had)
+    (S
+      (VP
+        (TO to)
+        (VP
+          (VB falsify)
+          (NP
+            (NP (DT the) (JJ true) (NN ownership))
+            (PP (IN of) (NP (DT the) (NN corporation))))))))
+  (. .))
+
+AFTER (CNF, h=inf, v=1):
+(S
+  (NP (DT The) (NP|<DT> (CD two) (NNS partners)))
+  (S|<NP>
+    (ADVP+RB merely)
+    (S|<NP-ADVP+RB>
+      (VP
+        (VBD had)
+        (S+VP
+          (TO to)
+          (VP
+            (VB falsify)
+            (NP
+              (NP (DT the) (NP|<DT> (JJ true) (NN ownership)))
+              (PP (IN of) (NP (DT the) (NN corporation)))))))
+      (. .))))
+
+ROUNDTRIP EXACT MATCH: True
+
+=== Example 4 (length=12) ===
+BEFORE (Cleaned Penn Tree):
+(S
+  (ADVP (RB Now))
+  (, ,)
+  (NP (NP (QP (RB only) (CD one)) (JJ local) (NN ringer)))
+  (VP (VBZ remains) (: :) (NP (JJ 64-year-old) (NNP Derek) (NNP Hammond)))
+  (. .))
+
+AFTER (CNF, h=inf, v=1):
+(S
+  (ADVP+RB Now)
+  (S|<ADVP+RB>
+    (, ,)
+    (S|<ADVP+RB-,>
+      (NP+NP (QP (RB only) (CD one)) (NP+NP|<QP> (JJ local) (NN ringer)))
+      (S|<ADVP+RB-,-NP+NP>
+        (VP
+          (VBZ remains)
+          (VP|<VBZ>
+            (: :)
+            (NP (JJ 64-year-old) (NP|<JJ> (NNP Derek) (NNP Hammond)))))
+        (. .)))))
+
+ROUNDTRIP EXACT MATCH: True
+
+=== Example 5 (length=12) ===
+BEFORE (Cleaned Penn Tree):
+(S
+  (ADVP (RB Also))
+  (, ,)
+  (NP (JJR more) (NNS people))
+  (VP
+    (VBD said)
+    (SBAR
+      (S
+        (NP (NNS conditions))
+        (VP (MD will) (VP (VB worsen) (PP (IN in) (NP (DT the) (NN period))))))))
+  (. .))
+
+AFTER (CNF, h=inf, v=1):
+(S
+  (ADVP+RB Also)
+  (S|<ADVP+RB>
+    (, ,)
+    (S|<ADVP+RB-,>
+      (NP (JJR more) (NNS people))
+      (S|<ADVP+RB-,-NP>
+        (VP
+          (VBD said)
+          (SBAR+S
+            (NP+NNS conditions)
+            (VP
+              (MD will)
+              (VP (VB worsen) (PP (IN in) (NP (DT the) (NN period)))))))
+        (. .)))))
+
+ROUNDTRIP EXACT MATCH: True

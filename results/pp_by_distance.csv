@@ -1,0 +1,9 @@
+dimension,bin,matched_np_vp,correct,accuracy_pct,np_to_vp_errors,vp_to_np_errors
+distance_from_parent_start,1-2,138,124,89.8551,10,4
+distance_from_parent_start,3-5,64,42,65.625,11,11
+distance_from_parent_start,6-10,18,13,72.2222,1,4
+distance_from_parent_start,11+,3,1,33.3333,1,1
+pp_start_token_position,0-4,30,29,96.6667,0,1
+pp_start_token_position,5-9,75,62,82.6667,4,9
+pp_start_token_position,10-14,67,52,77.6119,10,5
+pp_start_token_position,15-24,51,37,72.549,9,5

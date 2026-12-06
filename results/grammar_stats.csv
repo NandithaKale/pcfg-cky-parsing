@@ -1,0 +1,8 @@
+metric,value
+num_binary_rules,7219
+num_lexical_rules,7828
+num_total_rules,15047
+num_nonterminals,2751
+num_binarized_nonterminals,2553
+num_start_symbols,11
+vocab_size_with_unk,5003
